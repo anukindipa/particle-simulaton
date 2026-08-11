@@ -36,7 +36,7 @@ int main() {
   sf::RenderWindow window(sf::VideoMode({screen_dim, screen_dim}), "Particles");
   // window.setFramerateLimit(60);
 
-  auto data = data_oriented_particles{};
+  auto data = DataOrientedParticles{};
   auto fps_counter = FpsCounter{};
 
   while (window.isOpen()) {
