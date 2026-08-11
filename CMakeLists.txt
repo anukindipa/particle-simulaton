@@ -14,7 +14,12 @@ FetchContent_Declare(SFML
     GIT_SHALLOW ON
     EXCLUDE_FROM_ALL
     SYSTEM)
+# networking is not used + i dont want to intall dependancies
+set(SFML_BUILD_NETWORK OFF)
 FetchContent_MakeAvailable(SFML)
+
+# inlcude optimisations + make it easier for perf
+add_compile_options(-O3 -g -fno-omit-frame-pointer)
 
 add_executable(main 
     src/main.cpp
